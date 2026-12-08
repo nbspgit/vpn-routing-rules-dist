@@ -27,6 +27,7 @@ clients6.google.com
 cloudaicompanion.googleapis.com
 cloudconfig.googleapis.com
 d3ctxlq1ktw2nl.cloudfront.net
+data.n8t.work
 deepmind.com
 deepmind.google
 docker.com

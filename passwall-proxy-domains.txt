@@ -41,6 +41,7 @@ githubusercontent.com
 googleai.googleapis.com
 googleapis.com
 googleusercontent.com
+guzzoni.apple.com
 http-intake.logs.us5.datadoghq.com
 huggingface.co
 image.tmdb.org
